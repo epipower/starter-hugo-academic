@@ -1,7 +1,7 @@
 ---
 title: "Januar: Online Austauschtreffen "
 abstract: >-
-  Wann? Jeden 1. Dienstag im Monat ab 18.30 Uhr bis ca. 21.30 Uhr 
+  Wann? Jeden 1. Dienstag im Monat ab 18.30 Uhr.
 
 
   Wo? Online über Zoom
@@ -21,14 +21,14 @@ abstract: >-
 
   Die Daten für das Jahr sind nach der Registrierung einsehbar.
 location: ZOOM
-date: 2026-01-06T18:30:25.852Z
-date_end: 2026-01-06T21:30:26.396Z
+date: 2027-01-05T18:30:28.506Z
+date_end: 2027-01-05T21:30:11.510Z
 all_day: false
 event: "Januar: ZOOM Online Austauschtreffen "
 event_url: mailto:info@epipower.de
-publishDate: 2025-11-02T11:11:08.962Z
+publishDate: 2026-08-16T13:05:28.511Z
 draft: false
 featured: false
 image:
-  filename: 22ad0047-dd70-4563-83b3-d5be6ad47e21-1-.png
+  filename: austausch-treffen.png
 ---
