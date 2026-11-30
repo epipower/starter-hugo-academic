@@ -29,7 +29,7 @@ publishDate: 2025-01-27T16:54:35.832Z
 draft: false
 featured: false
 image:
-  filename: Image.png
+  filename: Image.jpg
   focal_point: Smart
   preview_only: false
 ---
